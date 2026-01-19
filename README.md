@@ -1,0 +1,2 @@
+# Vibe Coding实现CSDN自动发帖服务MCP服务
+一款基于springAi和Vibe Coding的csdn自动发帖MCP工具

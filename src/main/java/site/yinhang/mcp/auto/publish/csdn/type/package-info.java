@@ -1,0 +1,1 @@
+package site.yinhang.mcp.auto.publish.csdn.type;
